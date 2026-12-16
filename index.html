@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="Zeměpisný kvíz: poznáš všechny vlajky světa?">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0a0a0a" media="(prefers-color-scheme: dark)">
+  <title>Zeměpisný kvíz</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700;800&amp;display=swap" crossorigin>
+  <link rel="stylesheet" href="css/styly.css">
+  <script src="https://unpkg.com/lucide@0.469.0/dist/umd/lucide.min.js" defer></script>
+  <script type="module" src="js/app.js"></script>
+</head>
+<body>
+  <header class="horni-lista">
+    <div class="obal horni-lista-obsah">
+      <a class="logo" href="#/"><i data-lucide="globe"></i>Zeměpisný kvíz</a>
+      <span id="offline" class="offline" hidden><i data-lucide="wifi-off"></i>Offline</span>
+      <nav class="navigace" aria-label="Hlavní navigace">
+        <a href="#/" data-zalozka="kviz"><i data-lucide="circle-help"></i><span>Kvíz</span></a>
+        <a href="#/vysledky" data-zalozka="vysledky"><i data-lucide="chart-column"></i><span>Výsledky</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="obsah" class="obal" tabindex="-1">
+    <p class="hlaska">Načítám aplikaci…</p>
+  </main>
+
+  <noscript><p class="hlaska">Aplikace potřebuje zapnutý JavaScript.</p></noscript>
+</body>
+</html>
